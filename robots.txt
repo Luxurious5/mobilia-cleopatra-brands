@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://mobilia-cleopatra-brands.onrender.com/sitemap.xml

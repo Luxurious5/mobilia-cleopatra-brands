@@ -1,0 +1,757 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "3881794c55f877f4547213403226f834"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "62a2f78af0273a34c857fead405f6094"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "2110fdcc9616a96348b5f5ad11c64055"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e66ec016e1abd2297b17a5d038b695b7"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "d0fc1030089a37f93a2d51bf6d07565c"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/doumra-kiasky",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/index.html",
+        "type": "file",
+        "md5": "b9a9a24edd3e54457fbe6b85918bb2b8"
+    },
+    {
+        "path": "authors/doumra-kiasky/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/doumra-kiasky/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/page/2/index.html",
+        "type": "file",
+        "md5": "c53509392117793cb5eee40649953b66"
+    },
+    {
+        "path": "authors/doumra-kiasky/page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/page/3/index.html",
+        "type": "file",
+        "md5": "973a97e2fafafffe6c09db77251b48ee"
+    },
+    {
+        "path": "authors/doumra-kiasky/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/page/4/index.html",
+        "type": "file",
+        "md5": "dff168e6cf8e05650d70591ce00336c0"
+    },
+    {
+        "path": "authors/doumra-kiasky/page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/page/5/index.html",
+        "type": "file",
+        "md5": "e50440a9a67334de50ed05dff76e6ad7"
+    },
+    {
+        "path": "authors/doumra-kiasky/page/6",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/page/6/index.html",
+        "type": "file",
+        "md5": "873c78adf038e93da32d17186af622b1"
+    },
+    {
+        "path": "authors/doumra-kiasky/page/7",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/page/7/index.html",
+        "type": "file",
+        "md5": "82a6c0267dc3100c8554b923ed3b76f2"
+    },
+    {
+        "path": "authors/doumra-kiasky/page/8",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/page/8/index.html",
+        "type": "file",
+        "md5": "49eb739f53a72663019dfd1a3cf08d53"
+    },
+    {
+        "path": "authors/doumra-kiasky/page/9",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/doumra-kiasky/page/9/index.html",
+        "type": "file",
+        "md5": "9e5ced567ad852b16987cd01b429dab4"
+    },
+    {
+        "path": "discover-the-best-furniture-store-in-california-your-ultimate-guide-to-stylish-living",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-best-furniture-store-in-california-your-ultimate-guide-to-stylish-living/index.html",
+        "type": "file",
+        "md5": "c2752634c6e29ab878b9cf7cde254950"
+    },
+    {
+        "path": "discover-the-best-online-furniture-website-for-stylish-home-makeovers",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-best-online-furniture-website-for-stylish-home-makeovers/index.html",
+        "type": "file",
+        "md5": "41045612262638878e1b3d1e7d390f3b"
+    },
+    {
+        "path": "discover-the-elegance-top-trends-in-high-end-furniture-for-your-living-space",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-elegance-top-trends-in-high-end-furniture-for-your-living-space/index.html",
+        "type": "file",
+        "md5": "21f152c515c187dd438518d01bcc8141"
+    },
+    {
+        "path": "discover-the-latest-furniture-trends-for-modern-american-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-latest-furniture-trends-for-modern-american-homes/index.html",
+        "type": "file",
+        "md5": "b7a71418293e787a10c0cde43c5875a1"
+    },
+    {
+        "path": "discover-timeless-elegance-exploring-victorian-dressers-and-nightstands-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-timeless-elegance-exploring-victorian-dressers-and-nightstands-for-your-home/index.html",
+        "type": "file",
+        "md5": "a40699e427bc15b3221cb6629184cc66"
+    },
+    {
+        "path": "discovering-elegance-a-guide-to-victorian-buffets-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discovering-elegance-a-guide-to-victorian-buffets-for-your-home/index.html",
+        "type": "file",
+        "md5": "09747508311416487815b2c69e91db0a"
+    },
+    {
+        "path": "discovering-the-latest-furniture-trends-in-the-usa",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discovering-the-latest-furniture-trends-in-the-usa/index.html",
+        "type": "file",
+        "md5": "49c7ed254e12115396024fff01f692a9"
+    },
+    {
+        "path": "elegance-and-comfort-discovering-victorian-benches-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elegance-and-comfort-discovering-victorian-benches-for-your-home/index.html",
+        "type": "file",
+        "md5": "a60155c6331014b2d513403aadc3dfb5"
+    },
+    {
+        "path": "elevate-your-living-space-a-guide-to-choosing-victorian-end-tables-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elevate-your-living-space-a-guide-to-choosing-victorian-end-tables-for-your-home/index.html",
+        "type": "file",
+        "md5": "c8e65d5a5835a5b144c2974df8911788"
+    },
+    {
+        "path": "elevate-your-living-space-with-timeless-victorian-coffee-tables",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elevate-your-living-space-with-timeless-victorian-coffee-tables/index.html",
+        "type": "file",
+        "md5": "b34f0435c362ba00a08408fa8c3c361c"
+    },
+    {
+        "path": "elevate-your-space-guide-to-buying-luxury-furniture-online-in-the-usa",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elevate-your-space-guide-to-buying-luxury-furniture-online-in-the-usa/index.html",
+        "type": "file",
+        "md5": "5f09ec43eb9fb67be6df225023a50ca3"
+    },
+    {
+        "path": "elevate-your-space-with-timeless-elegance-a-guide-to-victorian-accent-chairs",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elevate-your-space-with-timeless-elegance-a-guide-to-victorian-accent-chairs/index.html",
+        "type": "file",
+        "md5": "6307f0b3a4c9bf17f512d01acd4a200c"
+    },
+    {
+        "path": "enhance-your-dining-experience-a-guide-to-choosing-victorian-dining-chairs",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-dining-experience-a-guide-to-choosing-victorian-dining-chairs/index.html",
+        "type": "file",
+        "md5": "218f796f85c73def9fc11b1bdb750560"
+    },
+    {
+        "path": "enhance-your-dining-experience-with-elegant-victorian-dining-sets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-dining-experience-with-elegant-victorian-dining-sets/index.html",
+        "type": "file",
+        "md5": "57e192fdcc95c39f4822ff661b6df7b7"
+    },
+    {
+        "path": "enhance-your-dining-room-elegance-with-victorian-dining-chairs-a-timeless-choice",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-dining-room-elegance-with-victorian-dining-chairs-a-timeless-choice/index.html",
+        "type": "file",
+        "md5": "3d08c270278ef74b1cb234b208cacd04"
+    },
+    {
+        "path": "enhance-your-dining-room-with-timeless-elegance-a-guide-to-victorian-buffets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-dining-room-with-timeless-elegance-a-guide-to-victorian-buffets/index.html",
+        "type": "file",
+        "md5": "5be413c4982815a9ac54c0db9aa63d6e"
+    },
+    {
+        "path": "enhance-your-home-decor-with-exquisite-victorian-vases-a-timeless-elegance",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-home-decor-with-exquisite-victorian-vases-a-timeless-elegance/index.html",
+        "type": "file",
+        "md5": "b31ca702073ebf86ea49793a39e25801"
+    },
+    {
+        "path": "enhance-your-homes-elegance-with-victorian-bedroom-sets-a-timeless-choice-for-usa-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-homes-elegance-with-victorian-bedroom-sets-a-timeless-choice-for-usa-homes/index.html",
+        "type": "file",
+        "md5": "a5d2dd2e99014e4fa77362e6352228e4"
+    },
+    {
+        "path": "enhance-your-homes-elegance-with-victorian-console-tables-and-mirrors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-homes-elegance-with-victorian-console-tables-and-mirrors/index.html",
+        "type": "file",
+        "md5": "289ad1dbe0321a2163b1fcf51058bb80"
+    },
+    {
+        "path": "enhance-your-living-space-with-elegant-victorian-accent-chairs",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-living-space-with-elegant-victorian-accent-chairs/index.html",
+        "type": "file",
+        "md5": "4d0c43b580549096e8b31e0f7e8dc7a4"
+    },
+    {
+        "path": "enhancing-your-home-decor-with-exquisite-victorian-vases-a-timeless-elegance",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhancing-your-home-decor-with-exquisite-victorian-vases-a-timeless-elegance/index.html",
+        "type": "file",
+        "md5": "871ed9ce6c86ca6cdbe628408dab3af4"
+    },
+    {
+        "path": "enhancing-your-home-with-timeless-elegance-a-guide-to-victorian-style-furniture-in-the-usa",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhancing-your-home-with-timeless-elegance-a-guide-to-victorian-style-furniture-in-the-usa/index.html",
+        "type": "file",
+        "md5": "dcc6f0e6ad370d70147826f09022de22"
+    },
+    {
+        "path": "exploring-the-elegance-top-victorian-sofas-and-loveseats-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-the-elegance-top-victorian-sofas-and-loveseats-for-your-home/index.html",
+        "type": "file",
+        "md5": "27ad854e1e125bb12ec13441ca692679"
+    },
+    {
+        "path": "exploring-the-timeless-elegance-of-victorian-beds-a-guide-for-your-modern-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-the-timeless-elegance-of-victorian-beds-a-guide-for-your-modern-home/index.html",
+        "type": "file",
+        "md5": "a15911cfe50b3c19dfbe47bdbf9dedc7"
+    },
+    {
+        "path": "exploring-the-timeless-elegance-of-victorian-dressers-and-nightstands-a-guide-for-usa-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-the-timeless-elegance-of-victorian-dressers-and-nightstands-a-guide-for-usa-homes/index.html",
+        "type": "file",
+        "md5": "e32f4bc6469efe58165778111045ce05"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "d457b4f0bea9562066f152528f11683e"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "7dea547f3943f45418cada148adbd194"
+    },
+    {
+        "path": "how-to-choose-the-perfect-furniture-for-your-usa-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-choose-the-perfect-furniture-for-your-usa-home/index.html",
+        "type": "file",
+        "md5": "fc3ee94c1cb9f9e5d4219f5603e72148"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "9998ca7ec76e3d1aedbb5758824f79aa"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/Mobilia-Cleopatra-Logo.webp",
+        "type": "file",
+        "md5": "d15ae83c31afefc4dce17b169693afaf"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-2xl.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-lg.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-md.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-sm.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-xl.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-xs.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/2/index.html",
+        "type": "file",
+        "md5": "47335482cde2f19cb3fa824ff9e56e4c"
+    },
+    {
+        "path": "page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/3/index.html",
+        "type": "file",
+        "md5": "bc38d09d81a38159dd7cc57e2eb6383a"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "90e3e28df682edbfc5c5f9a1bf40c945"
+    },
+    {
+        "path": "page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/5/index.html",
+        "type": "file",
+        "md5": "ed0979ae281f12147b68f6d78006d237"
+    },
+    {
+        "path": "page/6",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/6/index.html",
+        "type": "file",
+        "md5": "8c1cfd6bede2ad43379954a1d651149d"
+    },
+    {
+        "path": "page/7",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/7/index.html",
+        "type": "file",
+        "md5": "6173893e2db86a8eb089034290b9e389"
+    },
+    {
+        "path": "page/8",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/8/index.html",
+        "type": "file",
+        "md5": "3933e3629e9b28887578ab0f5e0cea13"
+    },
+    {
+        "path": "page/9",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/9/index.html",
+        "type": "file",
+        "md5": "6b3eff722959080364ca673e7541d58c"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "f14e77c6a1ff1a082e1ba646a0450912"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "24325aaeb6962e297af1812a781c6389"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "27f119ed675864f11e6ed2a67e0bb0db"
+    },
+    {
+        "path": "timeless-elegance-a-guide-to-victorian-sofas-and-loveseats-for-modern-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-a-guide-to-victorian-sofas-and-loveseats-for-modern-homes/index.html",
+        "type": "file",
+        "md5": "51978e5edfa3dbf51fd302316eb66e1e"
+    },
+    {
+        "path": "timeless-elegance-discover-the-charm-of-victorian-coffee-tables-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-discover-the-charm-of-victorian-coffee-tables-for-your-home/index.html",
+        "type": "file",
+        "md5": "ec2d7e5b742c6dcfcc88c74bc948bd8e"
+    },
+    {
+        "path": "timeless-elegance-discover-the-charm-of-victorian-end-tables-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-discover-the-charm-of-victorian-end-tables-for-your-home/index.html",
+        "type": "file",
+        "md5": "afaaa8bc2cad896064791ad4f4bc156c"
+    },
+    {
+        "path": "timeless-elegance-enhancing-your-space-with-victorian-benches",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-enhancing-your-space-with-victorian-benches/index.html",
+        "type": "file",
+        "md5": "622a7072d92bcd83fb421aaee75b8255"
+    },
+    {
+        "path": "timeless-elegance-how-victorian-console-tables-and-mirrors-elevate-your-home-decor",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-how-victorian-console-tables-and-mirrors-elevate-your-home-decor/index.html",
+        "type": "file",
+        "md5": "7118bc05bdae08b9204dd975e9d1c06c"
+    },
+    {
+        "path": "timeless-elegance-the-allure-of-victorian-beds-for-modern-homes-in-the-usa",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-the-allure-of-victorian-beds-for-modern-homes-in-the-usa/index.html",
+        "type": "file",
+        "md5": "12a5c4a68d5b06ce5228daee55369918"
+    },
+    {
+        "path": "transform-your-dining-experience-with-elegant-victorian-dining-sets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-dining-experience-with-elegant-victorian-dining-sets/index.html",
+        "type": "file",
+        "md5": "9ec9aa5794b84ba1e2167587066be52b"
+    },
+    {
+        "path": "transform-your-living-space-with-timeless-victorian-style-furniture-a-guide-for-the-modern-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-living-space-with-timeless-victorian-style-furniture-a-guide-for-the-modern-home/index.html",
+        "type": "file",
+        "md5": "814220664ab2ca671761fecd46d5df24"
+    },
+    {
+        "path": "transform-your-space-discover-the-latest-trends-in-usa-made-furniture",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-space-discover-the-latest-trends-in-usa-made-furniture/index.html",
+        "type": "file",
+        "md5": "cc19ac8f28037517dc6850bea61a3a5a"
+    },
+    {
+        "path": "transform-your-space-exploring-the-elegance-of-victorian-bedroom-sets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-space-exploring-the-elegance-of-victorian-bedroom-sets/index.html",
+        "type": "file",
+        "md5": "fcb3b996310f766d475f94fc6d0a4e3c"
+    },
+    {
+        "path": "transform-your-space-the-ultimate-guide-to-choosing-usa-made-furniture",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-space-the-ultimate-guide-to-choosing-usa-made-furniture/index.html",
+        "type": "file",
+        "md5": "27c3ba4f6f549f848fa8691f138c5852"
+    },
+    {
+        "path": "transform-your-space-with-elegant-pieces-from-homey-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-space-with-elegant-pieces-from-homey-design/index.html",
+        "type": "file",
+        "md5": "b71d90d2154d6bfe5f14f6a0e8bb472f"
+    },
+    {
+        "path": "transform-your-space-with-elegant-victorian-living-room-sets-a-timeless-choice-for-modern-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-space-with-elegant-victorian-living-room-sets-a-timeless-choice-for-modern-homes/index.html",
+        "type": "file",
+        "md5": "469718fa64c441aaab66456e765a5e4d"
+    },
+    {
+        "path": "unveiling-the-art-of-luxury-furniture-your-guide-to-timeless-elegance",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/unveiling-the-art-of-luxury-furniture-your-guide-to-timeless-elegance/index.html",
+        "type": "file",
+        "md5": "36dc6b6a98e6385fe5ae1aa94d06e376"
+    },
+    {
+        "path": "victorian-living-room-sets-transform-your-space-with-timeless-elegance",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/victorian-living-room-sets-transform-your-space-with-timeless-elegance/index.html",
+        "type": "file",
+        "md5": "33ea690368316b5d4eabc123478a1fd9"
+    }
+]
